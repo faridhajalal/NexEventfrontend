@@ -37,7 +37,9 @@ export default function Register() {
       <style>{`@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}} input::placeholder{color:#444}`}</style>
       <div style={{ width: '100%', maxWidth: '440px', animation: 'fadeUp 0.5s ease' }}>
         <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
-          <h1 style={{ fontWeight: 700, fontSize: '1.8rem', letterSpacing: '-0.5px', color: '#fff', margin: 0 }}>Nex<span style={{ color: '#D4AF37' }}>Event</span></h1>
+          <h1 style={{ fontWeight: 700, fontSize: '1.8rem', letterSpacing: '-0.5px', color: '#fff', margin: 0 }}>
+            Nex<span style={{ color: '#D4AF37' }}>Event</span>
+          </h1>
           <p style={{ color: '#A0A0A0', fontSize: '0.9rem', marginTop: '8px' }}>Create your account</p>
         </div>
         <div style={{ background: '#0d0d0d', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '20px', padding: '2rem' }}>
@@ -47,10 +49,10 @@ export default function Register() {
             </div>
           )}
           {[
-            { name: 'name',    label: 'Full Name',        type: 'text',     placeholder: 'Your name' },
-            { name: 'email',   label: 'Email',            type: 'email',    placeholder: 'you@example.com' },
-            { name: 'password',label: 'Password',         type: 'password', placeholder: '6+ characters' },
-            { name: 'confirm', label: 'Confirm Password', type: 'password', placeholder: 'Repeat password' },
+            { name: 'name',     label: 'Full Name',        type: 'text',     placeholder: 'Your name' },
+            { name: 'email',    label: 'Email',            type: 'email',    placeholder: 'you@example.com' },
+            { name: 'password', label: 'Password',         type: 'password', placeholder: '6+ characters' },
+            { name: 'confirm',  label: 'Confirm Password', type: 'password', placeholder: 'Repeat password' },
           ].map((field, i) => (
             <div key={field.name} style={{ marginBottom: i < 3 ? '1rem' : '1.5rem' }}>
               <label style={{ display: 'block', color: '#A0A0A0', fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.8px', textTransform: 'uppercase', marginBottom: '7px' }}>
